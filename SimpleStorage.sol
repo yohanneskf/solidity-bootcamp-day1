@@ -3,15 +3,15 @@ pragma solidity ^0.8.0;
 
 contract SimpleStorage {
 
-    uint public storedNumber;
+    uint256 public storedNumber;
 
     // Store a number
-    function store(uint _number) public {
+    function store(uint256 _number) public {
         storedNumber = _number;
     }
 
     // Retrieve the stored number
-    function retrieve() public view returns (uint) {
+    function retrieve() public view returns (uint256) {
         return storedNumber;
     }
 
